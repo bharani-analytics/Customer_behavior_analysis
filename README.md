@@ -43,6 +43,10 @@ The dashboard presents:
 - Applied SQL techniques such as GROUP BY, CASE statements, and window functions
 - Learned how to present insights effectively using Power BI dashboards
 - Gained confidence in working with multiple tools in a single project
+## Screenshot
+   <img width="1355" height="741" alt="Image" src="https://github.com/user-attachments/assets/4822333d-8ce1-41ac-88ba-3135a43529d0" />
 
 
 
+
+   
